@@ -19,7 +19,7 @@ Navigate to the `sound/sequences/us` folder in your decomp repository. Paste the
 ### JSON File
 
 Navigate to the `sound/sound_banks` folder in your decomp repository. Paste the newly generated file with the `.json` extension into this folder.
-- Notice that the generated JSON file starts with `XX`. Change it to be **one greater than the largest hexadecimal entry in the folder**. It is recommended to keep these entries in hexadecimal numerical order, but is not a hard requirement to do so.
+- Notice that the generated JSON file starts with `XX`. Change it to be one greater than the largest hexadecimal entry in the folder. It is recommended to keep these entries in hexadecimal numerical order, but is not a hard requirement to do so.
   - For example, if the filename with the largest entry begins with `2F`, your filename should be changed to begin with `30`.
 
 ## STEP 2: Adding a table entry to `sequences.json`
