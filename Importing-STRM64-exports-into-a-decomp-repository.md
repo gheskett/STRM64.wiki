@@ -45,10 +45,10 @@ For everybody else, navigate to the `src/audio` folder in your decomp repository
 ![image](https://github.com/gheskett/STRM64/assets/22061597/105f2acb-bc63-485a-849b-ba031ba9c5fa)
 - Note the table entry should match the index of the enum entry added to `seq_ids.h`. If you reordered the entries in that file for any reason, you will need to do so here as well.
 
-## STEP 5: Testing your imported audio
+## STEP 5: Testing your audio
 
-The simplest way to test whether your music works is to just replace any call to play a sequence. To replace the file select sequence, navigate to the `levels/menu` folder in your decomp repository, and open up `script.c`. Find the reference to `SEQ_MENU_FILE_SELECT` in the file and replace it with the new enum entry you created in step 3. Remember to save the file.
+The simplest way to test whether your audio imports work is to just replace any call to play a sequence. To replace the file select sequence, navigate to the `levels/menu` folder in your decomp repository, and open up `script.c`. Find the reference to `SEQ_MENU_FILE_SELECT` in the file and replace it with the new enum entry you created in step 3. Remember to save the file.
 - Your entry should look something like this:\
 ![image](https://github.com/gheskett/STRM64/assets/22061597/0c85da51-362a-4ce9-97b7-b258fa4f8ebf)
 
-Once you're ready, go ahead and build the game. If the game doesn't compile, read back and make sure you've followed everything correctly. Once the game is built, open it up and visit the file select menu. If you can hear your music and everything sounds good, then you are all done!
+Once you're ready, go ahead and build the game. If the game doesn't compile, read back and make sure you've followed everything correctly. Once the game is built, start it up and visit the file select menu. If you can hear your audio and everything sounds good, then you are all done!
