@@ -13,7 +13,7 @@ Navigate to the `sound/samples` folder in your decomp repository. Create a new f
 ### M64 File
 
 Navigate to the `sound/sequences/us` folder in your decomp repository. Paste the newly generated file with the `.m64` extension into this folder.
-- Notice that the generated M64 file starts with `XX`. Change it to be **one greater than the largest hexadecimal entry in the folder**. These files must be displayed in **hexadecimal numerical order, or the game may not compile**.
+- Notice that the generated M64 file starts with `XX`. **Change it to be one greater than the largest hexadecimal entry in the folder. These files must be displayed in hexadecimal numerical order, or the game may not compile.**
   - For example, if the filename with the largest entry begins with `29`, your filename should be changed to begin with `2A`.
 
 ### JSON File
