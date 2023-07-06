@@ -27,7 +27,7 @@ Navigate to the `sound/sound_banks` folder in your decomp repository. Paste the 
 Navigate to the `sound` folder in your decomp repository, and open up `sequences.json`. Add a comma to the very end of the last entry, and add a new line. In quotes, add the filename of your M64 file (without the extension) and follow it with a colon. Then within brackets and additional quotes, add the filename of your JSON file (also without the extension). Save and close the file.
 - For example, if your M64 file is named `23_my_sequence.m64` and your JSON file is named `26_my_soundbank.json`, your entry should look like this:\
 ![image](https://github.com/gheskett/STRM64/assets/22061597/8f09841a-5a68-4e8c-90c7-d2683cf550ef)
-- **Sequences must appear in hexadecimal incremental order. If this is not done properly, the game may not compile**.
+- **Sequences must appear in hexadecimal incremental order. If this is not done properly, the game may not compile.**
 
 ## STEP 3: Adding a new sequence enum
 
