@@ -15,12 +15,14 @@ Navigate to the `sound/samples` folder in your decomp repository. Create a new f
 Navigate to the `sound/sequences/us` folder in your decomp repository. Paste the newly generated file with the `.m64` extension into this folder.
 - Notice that the generated M64 file starts with `XX`. **Change it to be one greater than the largest hexadecimal entry in the folder. These files must be displayed in hexadecimal numerical order, or the game may not compile.**
   - For example, if the filename with the largest entry begins with `29`, your filename should be changed to begin with `2A`.
+  - Windows explorer may not show these files in the correct order, so be careful not to assign repeats.
 
 ### JSON File
 
 Navigate to the `sound/sound_banks` folder in your decomp repository. Paste the newly generated file with the `.json` extension into this folder.
 - Notice that the generated JSON file starts with `XX`. Change it to be one greater than the largest hexadecimal entry in the folder. It is recommended to keep these entries in hexadecimal numerical order, but is not a hard requirement to do so.
   - For example, if the filename with the largest entry begins with `2F`, your filename should be changed to begin with `30`.
+  - Windows explorer may not show these files in the correct order, so be careful not to assign repeats.
 
 ## STEP 2: Adding a table entry to `sequences.json`
 
