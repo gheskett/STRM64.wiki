@@ -33,7 +33,7 @@ Navigate to the `sound` folder in your decomp repository, and open up `sequences
 
 ## STEP 3: Adding a new sequence enum
 
-Navigate to the `include` folder in your decomp repository, and open up `seq_ids.h`. Add a new entry to the `SeqId` enum one above `SEQ_COUNT` and give it a name that appropriately reflects your files, while also being named similar in convention to the entries surrounding it to make it easier to find later. Remember to save the file.
+Navigate to the `include` folder in your decomp repository, and open up `seq_ids.h`. Add a new entry to the `SeqId` enum one above `SEQ_COUNT` and name it appropriately. Remember to save the file.
 - Your entry should look something like this:\
 ![image](https://github.com/gheskett/STRM64/assets/22061597/231a3201-bac7-4ab8-96c8-4e21bb4373f2)
 - Note the enum entry should match the index of the entry added to `sequences.json`. If you reordered the entries in that file for any reason, you will need to do so here as well.
